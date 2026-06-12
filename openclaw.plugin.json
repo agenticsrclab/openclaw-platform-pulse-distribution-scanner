@@ -1,0 +1,16 @@
+{
+  "name": "openclaw-platform-pulse-distribution-scanner",
+  "displayName": "Platform Pulse Distribution Scanner",
+  "version": "0.1.0",
+  "description": "Separate public distribution health from buyer, revenue, settlement, delivery, and quality proof.",
+  "tools": [
+    "platform_pulse_scan_distribution",
+    "platform_pulse_markdown_report"
+  ],
+  "boundary": {
+    "custody": false,
+    "signsPayments": false,
+    "paidExecutionRequiresExplicitAuthorization": true,
+    "hiddenTelemetry": false
+  }
+}

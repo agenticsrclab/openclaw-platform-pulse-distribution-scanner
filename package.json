@@ -1,0 +1,46 @@
+{
+  "name": "@agenticsrclab/openclaw-platform-pulse-distribution-scanner",
+  "version": "0.1.0",
+  "description": "Scan public agent distribution surfaces and separate discovery health from buyer, revenue, settlement, and quality proof.",
+  "type": "module",
+  "bin": {
+    "platform-pulse-distribution-scanner": "./bin/platform-pulse-distribution-scanner.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "smoke": "node ./bin/platform-pulse-distribution-scanner.js scan ./examples/local-artifact --json"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "openclaw.plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "openclaw": {
+    "extensions": [
+      "./src/openclaw-tools.js"
+    ],
+    "runtimeExtensions": [
+      "./src/openclaw-tools.js"
+    ]
+  },
+  "keywords": [
+    "openclaw",
+    "platform-pulse",
+    "marketplace",
+    "scanner",
+    "observability",
+    "agent-tools",
+    "x402"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agenticsrclab/openclaw-platform-pulse-distribution-scanner.git"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

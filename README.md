@@ -2,11 +2,10 @@
 
 ## Status
 
-Planned P1 repo. This directory currently contains the public project boundary,
-governance files, and product definition. The CLI is not implemented yet.
+MVP implemented and tested locally.
 
-Do not install this as a released tool until `package.json`, `bin/`, `src/`, and
-tests are added.
+The package has not been published from this local workspace yet. Use the local
+source commands below until the public package exists.
 
 Proposed public repo:
 
@@ -63,7 +62,15 @@ platform-pulse-distribution-report.json
 platform-pulse-distribution-report.md
 ```
 
-## Planned Install
+## Install
+
+From local source:
+
+```bash
+cd /Users/dtle/phoenix/non-profit-opensource/openclaw-platform-pulse-distribution-scanner
+npm test
+node ./bin/platform-pulse-distribution-scanner.js scan ./examples/local-artifact --json
+```
 
 After implementation and package publication:
 
@@ -71,6 +78,16 @@ After implementation and package publication:
 npm install -g @agenticsrclab/openclaw-platform-pulse-distribution-scanner
 platform-pulse-distribution-scanner scan ./artifact-or-url --json
 ```
+
+## Current CLI
+
+```bash
+platform-pulse-distribution-scanner scan <path-or-url> [--json] [--out <reports-dir>]
+```
+
+The MVP scans local artifact repos and basic public URLs. It reports
+`discovery_health`, `listing_integrity`, `payment_boundary_health`,
+`attribution_health`, and `proof_gap`.
 
 ## Non-Goals
 

@@ -1,0 +1,12 @@
+{
+  "schema_version": "agent-artifact.v1",
+  "artifact_type": "x402-service",
+  "owner": "agenticsrclab",
+  "public_repo": "agenticsrclab/demo-public-intel-x402-service",
+  "boundaries": {
+    "custody": false,
+    "signs_payments": false,
+    "hidden_telemetry": false,
+    "paid_execution_requires_explicit_authorization": true
+  }
+}
